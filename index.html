@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leontina Nikolovska CV</title>
+
+<style>
+:root {
+    --color-navy: #1a2e4a;
+    --color-blue-accent: #3f7cac;
+    --color-text-dark: #222222;
+    --color-text-grey: #666666;
+    --color-light-grey: #d9d9d9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.cv-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 35%;
+    background-color: var(--color-navy);
+    color: white;
+    padding: 40px 25px;
+}
+
+.main-content {
+    width: 65%;
+    background-color: white;
+    padding: 40px;
+}
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 25px;
+    object-fit: cover;
+}
+
+.sidebar-heading {
+    text-transform: uppercase;
+    font-size: 18px;
+    border-left: 6px solid var(--color-blue-accent);
+    padding-left: 10px;
+    margin: 25px 0 15px;
+}
+
+.sidebar p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: var(--color-navy);
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.job-title-main {
+    color: var(--color-text-grey);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.summary {
+    color: var(--color-text-dark);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--color-navy);
+    border-bottom: 2px solid var(--color-blue-accent);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    margin-top: 25px;
+    letter-spacing: 1px;
+}
+
+.icon {
+    width: 12px;
+    height: 12px;
+    background-color: var(--color-blue-accent);
+    margin-right: 10px;
+}
+
+.job-entry {
+    margin-bottom: 25px;
+}
+
+.job-title {
+    font-weight: bold;
+    color: var(--color-text-dark);
+    margin-bottom: 5px;
+}
+
+.company {
+    color: var(--color-text-grey);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.date {
+    color: var(--color-blue-accent);
+    font-style: italic;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.job-entry ul {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.language-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.lang-name {
+    width: 80px;
+    font-size: 14px;
+}
+
+.bar-track {
+    flex: 1;
+    height: 10px;
+    background-color: var(--color-light-grey);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: var(--color-blue-accent);
+    border-radius: 20px;
+}
+
+.lang-level {
+    font-size: 12px;
+    color: #cccccc;
+    font-style: italic;
+    margin-bottom: 15px;
+    margin-left: 80px;
+}
+
+@media (max-width: 600px) {
+    .cv-wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar,
+    .main-content {
+        width: 100%;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        margin: 0;
+    }
+
+    * {
+        color: black !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv-wrapper">
+
+<div class="sidebar">
+
+<img class="profile-photo"
+src="fotografija.jpg" alt="Profile photo">
+
+<h3 class="sidebar-heading">Contact</h3>
+
+<p>Email: leontina.nikolovska1003@gmail.com</p>
+<p>Phone: +389 077810008</p>
+<p>Address: Ul.522 br.2</p>
+
+<h3 class="sidebar-heading">Skills</h3>
+
+<ul class="skills-list">
+<li>Microsoft Office Tools</li>
+<li>Teamwork</li>
+<li>Creativity</li>
+<li>Management Skills</li>
+<li>Critical Thinking</li>
+</ul>
+
+<h3 class="sidebar-heading">Languages</h3>
+
+<div class="language-row">
+<span class="lang-name">English</span>
+<div class="bar-track">
+<div class="bar-fill" style="width:90%;"></div>
+</div>
+</div>
+
+<p class="lang-level">Advanced</p>
+
+<div class="language-row">
+<span class="lang-name">Macedonian</span>
+<div class="bar-track">
+<div class="bar-fill" style="width:100%;"></div>
+</div>
+</div>
+
+<p class="lang-level">Native</p>
+
+</div>
+
+<div class="main-content">
+
+<h1>Leontina Nikolovska</h1>
+
+<p class="job-title-main">Student of Electronic Business</p>
+
+<p class="summary">
+Motivated and creative student with strong communication,
+organizational and teamwork skills. Interested in marketing,
+business development and digital communication.
+</p>
+
+<div class="section-heading">
+<span class="icon"></span>
+Education
+</div>
+
+<div class="job-entry">
+<p class="job-title">Bachelor's Degree in Electronic Business</p>
+<p class="company">Ss. Cyril and Methodius University - Faculty of Economics, Skopje</p>
+<p class="date">Current Studies</p>
+</div>
+
+<div class="job-entry">
+<p class="job-title">Secondary School - Goce Delchev</p>
+<p class="company">Kumanovo</p>
+<p class="date">Completed</p>
+</div>
+
+<div class="section-heading">
+<span class="icon"></span>
+Work Experience
+</div>
+
+<div class="job-entry">
+<p class="job-title">Dispatcher - Euromelos Transport</p>
+<p class="company">Kumanovo</p>
+<p class="date">June 2025 - October 2025</p>
+
+<ul>
+<li>Coordinated transport communication and schedules.</li>
+<li>Worked with international clients and drivers.</li>
+</ul>
+</div>
+
+<div class="job-entry">
+<p class="job-title">Promoter - Marketing Agency</p>
+<p class="company">North Macedonia</p>
+<p class="date">2026 - Present</p>
+
+<ul>
+<li>Promoted products and communicated with customers.</li>
+<li>Improved teamwork and presentation skills.</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
